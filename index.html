@@ -2,6 +2,15 @@
 <html lang="pt">
 <head>
 <meta charset="UTF-8">
+<!-- Sécurité (site statique GitHub Pages : pas d'en-têtes HTTP serveur possibles, donc meta).
+     CSP restrictive mais compatible avec GA4 + Clarity (après consentement) et Google Fonts.
+     'unsafe-inline' reste nécessaire car scripts et styles sont dans ce fichier unique ;
+     frame-ancestors / HSTS / X-Frame-Options exigeraient de vrais en-têtes HTTP (hébergeur ou Cloudflare). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://*.clarity.ms; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com; img-src 'self' data: blob: https://www.google-analytics.com https://*.google-analytics.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; frame-src 'none'; object-src 'none'; media-src 'none'; worker-src 'self' blob:; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), display-capture=()">
+<meta name="theme-color" content="#0f172a">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Seguro na França em Português | Allez Sécurité — Cotação Online</title>
 <meta name="description" content="Seguro na França em português: seguro de saúde (mutuelle), seguro auto / de carro, seguro habitação, RC Pro e seguro decenal (décennale) para brasileiros e portugueses na França. Corretor de seguros na França em português, cotação online e simulação gratuita pelo WhatsApp, sem termos complicados.">
@@ -237,7 +246,7 @@ footer a:hover{color:#fff}
     <nav class="main" aria-label="Navegação principal">
       <a href="#servicos">Seguros</a><a href="#como-funciona">Como funciona</a><a href="#clientes">Clientes</a><a href="#faq">Perguntas frequentes</a>
     </nav>
-    <a class="btn btn-wa btn-head" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">
+    <a class="btn btn-wa btn-head" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">
       <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
       <span>Falar em Português</span>
     </a>
@@ -251,7 +260,7 @@ footer a:hover{color:#fff}
       <h1>Não se deixe mais <span class="u">enganar</span> pelos seguros em França.</h1>
       <p class="lead">Seguro na França em português para brasileiros, portugueses e toda a comunidade lusófona: saúde (mutuelle), automóvel, habitação, RC Pro, décennale ou qualquer outro seguro — <strong>sem termos complicados</strong>, sem barreiras linguísticas, com cotação online e um especialista que fala a sua língua.</p>
       <div class="hero-ctas">
-        <a class="btn btn-hero" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">
+        <a class="btn btn-hero" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">
           <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
           SIMULAÇÃO GRATUITA
         </a>
@@ -316,7 +325,7 @@ footer a:hover{color:#fff}
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Assistência e proteção do condutor</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ajuda com a carte grise e o relevé d'information</li>
           </ul>
-          <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">Simular o meu seguro auto</a>
+          <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">Simular o meu seguro auto</a>
         </div>
       </article>
       <article class="serv" id="seguro-saude">
@@ -329,7 +338,7 @@ footer a:hover{color:#fff}
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ótica, dentário e hospitalização</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Cobertura para toda a família</li>
           </ul>
-          <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">Simular a minha mutuelle</a>
+          <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">Simular a minha mutuelle</a>
         </div>
       </article>
       <article class="serv" id="seguro-habitacao">
@@ -342,7 +351,7 @@ footer a:hover{color:#fff}
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Danos por água, incêndio e roubo</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Responsabilidade civil incluída</li>
           </ul>
-          <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">Simular a minha habitação</a>
+          <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">Simular a minha habitação</a>
         </div>
       </article>
       <article class="serv" id="seguro-rc-pro">
@@ -355,7 +364,7 @@ footer a:hover{color:#fff}
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Attestation RC Pro para os seus clientes e chantier</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ajuda com os documentos em francês</li>
           </ul>
-          <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">Simular a minha RC Pro</a>
+          <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">Simular a minha RC Pro</a>
         </div>
       </article>
     </div>
@@ -369,97 +378,97 @@ footer a:hover{color:#fff}
     <h2 id="outros-titulo">Outros seguros</h2>
     <p class="sub">Para si, para a sua família ou para a sua empresa: tratamos também destes seguros, sempre explicados em português e com simulação gratuita pelo WhatsApp.</p>
     <div class="outros-grid">
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro moto / scooter — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro moto / scooter — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M5.5 16.5 9 10h4l2.5 6.5M9 10 7.5 6H5M13 10l1.5-3.5H17"/></svg></span>
         <h3>Moto / Scooter</h3>
         <p>Proteção para a sua moto ou scooter, do essencial ao tous risques.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro décennale construção — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro décennale construção — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l6-4v17M10 21V11l7 3v7M3 21h18M7 9h.01M7 13h.01M7 17h.01M14 16h.01"/></svg></span>
         <h3>Seguro Decenal / Décennale — Construção</h3>
         <p>Seguro decenal na França para brasileiros e portugueses da construção: a garantie décennale dos seus trabalhos de bâtiment, explicada em português.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro multirisque profissional — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro multirisque profissional — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v10h16V10M3 6l1.5-3h15L21 6c0 1.7-1.3 3-3 3-1.2 0-2.2-.6-2.7-1.5C14.8 8.4 13.7 9 12.5 9S10 8.4 9.5 7.5C9 8.4 8 9 6.8 9 5 9 3 7.7 3 6Z"/><path d="M9.5 20v-5h5v5"/></svg></span>
         <h3>Multirisque Profissional</h3>
         <p>Para a sua loja, escritório ou local comercial: atividade e instalações protegidas.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro frota de empresa — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro frota de empresa — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 16V7h11v9M13.5 10h4l3.5 3.5V16"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/><path d="M8.3 17.5h6.9M2.5 17.5h2.2M18.8 17.5h2.2"/></svg></span>
         <h3>Frota / Veículos de trabalho</h3>
         <p>Seguro automóvel, moto e veículos de trabalho da empresa protegidos de forma simples, num só acompanhamento.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro prévoyance — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro prévoyance — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.4 3.6 5 7 5c2 0 3.9 1.1 5 2.8C13.1 6.1 15 5 17 5c3.4 0 5.6 3.4 4.3 6.8C19.5 16.4 12 21 12 21Z"/></svg></span>
         <h3>Prévoyance</h3>
         <p>Proteção do seu rendimento em caso de doença, invalidez ou décès.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro proteção jurídica — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro proteção jurídica — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 21h12M12 6H5m7 0h7M5 6l-2.5 6a3.6 3.6 0 0 0 5 0L5 6Zm14 0-2.5 6a3.6 3.6 0 0 0 5 0L19 6Z"/></svg></span>
         <h3>Proteção Jurídica</h3>
         <p>Apoio e defesa dos seus direitos em caso de litígio, sem ficar sozinho.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro animais de estimação — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro animais de estimação — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="9" r="1.7"/><circle cx="10" cy="5.5" r="1.7"/><circle cx="14.5" cy="5.5" r="1.7"/><circle cx="18.5" cy="9" r="1.7"/><path d="M12.2 11c3.2 0 5.8 2.4 5.8 5 0 1.9-1.6 3-3.6 3-1 0-1.4-.3-2.2-.3s-1.2.3-2.2.3c-2 0-3.6-1.1-3.6-3 0-2.6 2.6-5 5.8-5Z"/></svg></span>
         <h3>Animais de estimação</h3>
         <p>Cuidados veterinários para o seu cão ou gato, sem surpresas nas contas.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro bicicleta / trottinette elétrica — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro bicicleta / trottinette elétrica — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17 10 9h5M10 9l3.5 8M15 9l3 8M13.5 6H16"/></svg></span>
         <h3>Bicicleta / Trottinette elétrica</h3>
         <p>Para circular tranquilo de bicicleta ou trottinette elétrica, todos os dias.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro viagem — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro viagem — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 13.5 3 11l1.5-1.5L11 11l3.8-5.8c.6-.9 1.9-1.2 2.8-.6.9.6 1.1 1.8.5 2.7L14 12.5l1.8 6-1.7.7-2.3-4.7-2.5 3.2-.3 3-1.8.5.6-4.2-3.3 1L3.6 16l6.9-2.5Z"/></svg></span>
         <h3>Viagem</h3>
         <p>Assistência e proteção nas suas viagens, dentro e fora de França.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro escolar / crianças — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro escolar / crianças — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 2.5 8.5 12 13l7.5-3.6V16"/><path d="M6.5 10.8V16c0 1.7 2.5 3 5.5 3s5.5-1.3 5.5-3v-5.2"/></svg></span>
         <h3>Escolar / Crianças</h3>
         <p>Proteção para os seus filhos, na escola e nas atividades do dia a dia.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro responsabilidade civil vida privada — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro responsabilidade civil vida privada — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.8-3.2 2.9-4.8 5.5-4.8s4.7 1.6 5.5 4.8"/><path d="M15.5 5.4a3.2 3.2 0 0 1 0 5.9M17.8 15.6c1.5.7 2.5 2.2 2.9 4.4"/></svg></span>
         <h3>Responsabilidade Civil</h3>
         <p>Vida privada: os danos que pode causar a terceiros no dia a dia.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro obsèques / funeral — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro obsèques / funeral — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.4"/><path d="M12 6.6C10.8 4.7 12 2.8 12 2.8s1.2 1.9 0 3.8ZM9.8 7.6C7.7 7.2 6.3 5.5 6.3 5.5s2.2-.4 3.5 2.1ZM14.2 7.6c2.1-.4 3.5-2.1 3.5-2.1s-2.2-.4-3.5 2.1ZM10 11.2c-1.8 1.2-4 .7-4 .7s1.4-1.8 4-.7ZM14 11.2c1.8 1.2 4 .7 4 .7s-1.4-1.8-4-.7ZM12 11.4V21"/></svg></span>
         <h3>Obsèques / Funeral</h3>
         <p>Prepare tudo com antecedência e poupe a sua família a essa preocupação.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguro 1º Euro saúde sem Carte Vitale — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguro 1º Euro saúde sem Carte Vitale — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.4 3.6 5 7 5c2 0 3.9 1.1 5 2.8C13.1 6.1 15 5 17 5c3.4 0 5.6 3.4 4.3 6.8C19.5 16.4 12 21 12 21Z"/><path d="M12 8v6M9 11h6"/></svg></span>
         <h3>Seguro 1º Euro — Saúde</h3>
         <p>Chegando à França, ainda sem Carte Vitale ou em processo de residência / visto? Reembolso de despesas médicas e urgências desde o primeiro euro, sem depender da Sécurité Sociale.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="GAV Garantie des Accidents de la Vie acidentes pessoais — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="GAV Garantie des Accidents de la Vie acidentes pessoais — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
         <h3>GAV — Acidentes Pessoais</h3>
         <p>Garantie des Accidents de la Vie: proteção para si e para a família em caso de acidente na vida do dia a dia, em casa, no desporto ou em viagem.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Assurance-Vie seguro vida e poupança — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Assurance-Vie seguro vida e poupança — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V6a2 2 0 0 1 2-2h13v13H6a2 2 0 0 0-2 2Zm0 0a2 2 0 0 0 2 2h13"/><path d="M8 8h7"/></svg></span>
         <h3>Assurance-Vie / Seguro Vida</h3>
         <p>Poupança e proteção da família a longo prazo, com as regras francesas explicadas em português, sem termos complicados.</p>
         <span class="tcta">Pedir simulação <span aria-hidden="true">→</span></span>
       </a>
-      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Seguros locatícios e proteção empresarial — pedir simulação no WhatsApp">
+      <a class="tile" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Seguros locatícios e proteção empresarial — pedir simulação no WhatsApp">
         <span class="tico"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"/></svg></span>
         <h3>Locatício / Proteção Empresarial</h3>
         <p>Seguros locatícios para quem arrenda casa e proteção empresarial completa para a sua atividade em França.</p>
@@ -468,7 +477,7 @@ footer a:hover{color:#fff}
     </div>
     <div class="outros-note">
       <p><strong>Fazemos todos os seguros, exceto seguro de empréstimo (prêt / emprunteur).</strong><br>Se não encontrar o seu seguro aqui, fale connosco no WhatsApp.</p>
-      <a class="btn btn-hero" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">
+      <a class="btn btn-hero" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">
         <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
         Perguntar no WhatsApp
       </a>
@@ -526,7 +535,7 @@ footer a:hover{color:#fff}
       <div class="preview" id="preview" aria-live="polite"></div>
       <div class="msg-actions">
         <button class="btn btn-copy" id="btn-copy" type="button">Copiar a mensagem</button>
-        <a class="btn btn-hero" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">
+        <a class="btn btn-hero" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">
           <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
           Abrir o WhatsApp
         </a>
@@ -559,7 +568,7 @@ footer a:hover{color:#fff}
       <figure class="depo"><div class="stars" aria-label="5 em 5 estrelas">★★★★★</div><blockquote>“Resposta super rápida via WhatsApp e resolução imediata da minha attestation de habitação.”</blockquote><figcaption>Suporte rápido<small>Seguro habitação</small></figcaption></figure>
     </div>
     <div class="center" style="margin-top:38px">
-      <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" style="padding:16px 30px">
+      <a class="btn btn-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" style="padding:16px 30px">
         <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
         Falar connosco no WhatsApp agora
       </a>
@@ -587,7 +596,7 @@ footer a:hover{color:#fff}
       <details><summary>Preciso de uma RC Pro para a minha empresa?<span class="plus">+</span></summary>
         <div class="ans">Se é auto-entrepreneur, artesão ou tem uma empresa, a RC Pro (responsabilidade civil profissional) protege-o se a sua atividade causar um dano a um cliente ou a terceiros. Muitos clientes e chantiers pedem a attestation RC Pro antes de começar o trabalho. Diga-nos a sua atividade no WhatsApp e preparamos uma simulação explicada em português.</div></details>
       <details><summary>Fazem outros seguros além de auto, saúde, habitação e RC Pro?<span class="plus">+</span></summary>
-        <div class="ans">Sim — fazemos todos os seguros, exceto seguro de empréstimo (prêt / emprunteur). Por exemplo: moto / scooter, décennale para a construção, multirisque profissional, frota de empresa, prévoyance, proteção jurídica, animais de estimação, bicicleta / trottinette elétrica, viagem, escolar, responsabilidade civil vida privada, obsèques, Seguro 1º Euro, GAV (Garantie des Accidents de la Vie), Assurance-Vie / seguro vida, acidentes pessoais, seguros locatícios e proteção empresarial. Se não encontrar o seu seguro nesta lista, <a href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" style="color:var(--emerald);font-weight:800;text-decoration:underline;text-underline-offset:3px">fale connosco no WhatsApp</a>.</div></details>
+        <div class="ans">Sim — fazemos todos os seguros, exceto seguro de empréstimo (prêt / emprunteur). Por exemplo: moto / scooter, décennale para a construção, multirisque profissional, frota de empresa, prévoyance, proteção jurídica, animais de estimação, bicicleta / trottinette elétrica, viagem, escolar, responsabilidade civil vida privada, obsèques, Seguro 1º Euro, GAV (Garantie des Accidents de la Vie), Assurance-Vie / seguro vida, acidentes pessoais, seguros locatícios e proteção empresarial. Se não encontrar o seu seguro nesta lista, <a href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" style="color:var(--emerald);font-weight:800;text-decoration:underline;text-underline-offset:3px">fale connosco no WhatsApp</a>.</div></details>
       <details><summary>Por que contratar um seguro com atendimento 100% em português na França?<span class="plus">+</span></summary>
         <div class="ans">Porque o sistema de seguros francês pode ser burocrático e complexo: papelada francesa complicada, barreira do idioma e o receio de assinar sem perceber. Com atendimento 100% em português e francês, entende exatamente o que está a contratar, evita pegadinhas nas cláusulas e resolve qualquer sinistro na sua língua, com acompanhamento em caso de sinistro ou acidente.</div></details>
       <details><summary>É possível economizar em relação aos seguros dos bancos tradicionais franceses?<span class="plus">+</span></summary>
@@ -631,7 +640,7 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <h2 id="cta-titulo">Pronto para perceber, finalmente, o seu seguro em França?</h2>
     <p>Uma mensagem chega. Respondemos em português, com uma simulação clara e sem compromisso.</p>
-    <a class="btn btn-hero" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">
+    <a class="btn btn-hero" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">
       <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
       SIMULAÇÃO GRATUITA
     </a>
@@ -661,7 +670,7 @@ footer a:hover{color:#fff}
         <li><a href="#faq">Perguntas frequentes</a></li>
       </ul></div>
       <div><h4>Contacto</h4><ul>
-        <li><a href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener">WhatsApp — falar em português</a></li>
+        <li><a href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer">WhatsApp — falar em português</a></li>
         <li><a href="mailto:allez.securite@gmail.com">allez.securite@gmail.com</a></li>
         <li style="padding:6px 0">Allez Sécurité — SegurosFrança<br>Toulon — França (FR)</li>
       </ul></div>
@@ -685,7 +694,7 @@ footer a:hover{color:#fff}
   </div>
 </div>
 
-<a class="float-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener" aria-label="Falar no WhatsApp em português">
+<a class="float-wa" href="https://wa.me/message/XOOMF5OW4Y2OE1" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp em português">
   <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
   Simulação gratuita
 </a>

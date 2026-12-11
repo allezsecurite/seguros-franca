@@ -1,0 +1,5 @@
+Contact: mailto:allez.securite@gmail.com
+Expires: 2027-12-11T23:59:59.000Z
+Preferred-Languages: fr, pt
+Canonical: https://allezsecurite.github.io/seguros-franca/.well-known/security.txt
+Policy: https://allezsecurite.github.io/seguros-franca/
