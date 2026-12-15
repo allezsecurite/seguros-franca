@@ -65,6 +65,19 @@ Simulação gratuita e sem compromisso pelo WhatsApp, resposta rápida, compara�
 - Sinistro auto: constat amiable, declaração, franquia, assistência.
 - Lei Hamon: mudar de seguradora após 1 ano sem dupla cobertura.
 
+
+## Páginas dedicadas
+- Seguro auto: https://allezsecurite.github.io/seguros-franca/seguro-auto/
+- Mutuelle: https://allezsecurite.github.io/seguros-franca/mutuelle/
+- Seguro habitação: https://allezsecurite.github.io/seguros-franca/seguro-habitacao/
+- RC Pro: https://allezsecurite.github.io/seguros-franca/rc-pro/
+- Seguro decenal: https://allezsecurite.github.io/seguros-franca/seguro-decenal/
+- Seguro 1º Euro: https://allezsecurite.github.io/seguros-franca/seguro-1-euro/
+- CNH brasileira: https://allezsecurite.github.io/seguros-franca/cnh-brasileira-franca/
+- Sem Carte Vitale: https://allezsecurite.github.io/seguros-franca/sem-carte-vitale/
+- Blog CNH: https://allezsecurite.github.io/seguros-franca/blog-cnh-franca/
+- Blog Carte Vitale: https://allezsecurite.github.io/seguros-franca/blog-carte-vitale-mutuelle/
+
 ## Links
 - Site: https://allezsecurite.github.io/seguros-franca/
 - Vá Seguro: https://www.vaseguro.com.br/seguro-franca
