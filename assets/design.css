@@ -598,3 +598,8 @@ nav[aria-label="breadcrumb"] a{color:var(--trust)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 @media (max-width:640px){.sit-card p{display:block}}
+
+/* Corrections SEO 18/12/2026 : H1 articles blog + ligne source officielle */
+.blog-card>h1{font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:800;line-height:1.2}
+.fonte-oficial{font-size:.92rem;color:var(--muted);margin:18px 0 4px}
+.fonte-oficial a{color:var(--trust,#0b4f8a);text-decoration:underline;text-underline-offset:2px}
