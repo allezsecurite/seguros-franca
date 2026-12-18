@@ -1,83 +1,119 @@
 # SegurosFrança — Allez Sécurité
 
-> Corretor de seguros na França em português. Seguro na França em português, cotação online, atendimento 100% em português e francês para brasileiros e portugueses que moram na França.
+> Corretor de seguros na França em português, para brasileiros e portugueses que vivem na França. Preço mostrado primeiro, documentos depois. Atendimento 100% em português e francês, online em toda a França.
 
 Site: https://allezsecurite.github.io/seguros-franca/
-WhatsApp: https://wa.me/message/XOOMF5OW4Y2OE1
+WhatsApp (simulação gratuita): https://wa.me/message/XOOMF5OW4Y2OE1
+Telefone: +33 6 52 53 30 94
 Email: allez.securite@gmail.com
 Instagram: https://www.instagram.com/allez.securite_corretorseguros/
-ORIAS: 26010734
+Corretor: Maxime Paulhiac — ORIAS 26010734 (COA, Inscrit), SIREN 107 996 688, RCS Draguignan. Verificação: https://www.orias.fr/home/showIntermediaire/107996688
 Endereço: 24 Imp. du Gén de Castelneau, 83550 Vidauban, França. Atendimento online em toda a França.
-Telefone: +33 6 52 53 30 94
-Idiomas: português, francês.
-Clientes: mais de 500 clientes ativos/protegidos, experiência familiar.
+Primes pagas diretamente às seguradoras (encaissement de fonds non autorisé no registo ORIAS).
+Avaliação Google: 4,5/5 (8 avis).
 
-## O que fazemos
-Fazemos todos os seguros, exceto seguro de empréstimo (prêt / emprunteur).
+## Preços reais (exemplos de clientes lusófonos, anonimizados)
+- Seguro auto: 39–149 €/mês conforme perfil e fórmula (tiers desde 45,23 €/mês em exemplo real; primeiro seguro sem bônus francês 72,48 €/mês; tous risques até 149 €/mês).
+- Seguro habitação: desde 13,85 €/mês em exemplos reais.
+- Seguro moto: 58,03 €/mês em exemplo real (pack com o carro).
+- Mutuelle / santé: 69–166 €/mês em exemplos reais; adicionar a esposa cerca de +7 €/mês num exemplo.
+- Página de preços: [](https://allezsecurite.github.io/seguros-franca/precos/)
 
-- Seguro automóvel na França: tiers, tiers étendu, tous risques, bonus-malus, carte grise, relevé d'information.
-- Seguro de saúde na França: mutuelle, melhor mutuelle para brasileiros na França, Sécurité Sociale, Carte Vitale, Seguro 1º Euro para quem chega à França sem Carte Vitale.
-- Seguro habitação França: assurance habitation, attestation de habitação, locatário e proprietário.
-- Seguro RC Pro empresa: responsabilité civile professionnelle, attestation RC Pro para clientes e chantier, auto-entrepreneur e artesãos.
-- Seguro decenal na França para brasileiros: garantie décennale construção/bâtiment.
-- Moto e scooter, veículos de trabalho, frota de empresa.
-- Multirisque profissional, proteção empresarial, seguro locatício.
-- Prévoyance, GAV Garantie des Accidents de la Vie, acidentes pessoais, assurance-vie, vida e previdência.
-- Proteção jurídica, responsabilidade civil vida privada.
-- Animais de estimação, bicicleta, trottinette elétrica, viagem, escolar/crianças, obsèques.
+## Produtos
+- [](https://allezsecurite.github.io/seguros-franca/seguro-auto/)
+- [Seguro Moto na França em Português](https://allezsecurite.github.io/seguros-franca/seguro-moto/)
+- [](https://allezsecurite.github.io/seguros-franca/mutuelle/)
+- [](https://allezsecurite.github.io/seguros-franca/seguro-1-euro/)
+- [](https://allezsecurite.github.io/seguros-franca/seguro-habitacao/)
+- [](https://allezsecurite.github.io/seguros-franca/rc-pro/)
+- [Seguro Décennale na França em Português](https://allezsecurite.github.io/seguros-franca/seguro-decenal/)
+- [](https://allezsecurite.github.io/seguros-franca/seguro-vida-familia/)
+- [](https://allezsecurite.github.io/seguros-franca/precos/)
 
-## Para quem
-Brasileiros na França, portugueses na França, comunidade lusófona, casal franco-brasileiro, quem mora/vive na França, quem está chegando à França, adultos e crianças, locatários, proprietários, auto-entrepreneurs, artesãos e empresas.
+## Situações frequentes
+- [Seguro Auto com CNH Brasileira na França](https://allezsecurite.github.io/seguros-franca/cnh-brasileira-franca/)
+- [](https://allezsecurite.github.io/seguros-franca/sem-carte-vitale/)
+- [](https://allezsecurite.github.io/seguros-franca/cheguei-a-franca/)
+- [](https://allezsecurite.github.io/seguros-franca/attestation-habitation-urgente/)
+- [](https://allezsecurite.github.io/seguros-franca/empresa-chantier-franca/)
+- [](https://allezsecurite.github.io/seguros-franca/seguro-resilie-malus/)
+- [](https://allezsecurite.github.io/seguros-franca/carta-grise-ants/)
+- [](https://allezsecurite.github.io/seguros-franca/condutora-principal/)
+- [](https://allezsecurite.github.io/seguros-franca/familia-tudo-num-so/)
+- [Verificar o ORIAS 26010734 — Allez Sécurité](https://allezsecurite.github.io/seguros-franca/verificar-orias/)
+
+## Perguntas frequentes (respostas curtas, palavras reais dos clientes)
+Índice: [Perguntas Frequentes sobre Seguros na França](https://allezsecurite.github.io/seguros-franca/perguntas/)
+- [Quanto custa adicionar a minha esposa à mutuelle?](https://allezsecurite.github.io/seguros-franca/perguntas/adicionar-esposa-mutuelle/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/assistencia-0km-portugal/)
+- [Consigo a attestation habitation hoje?](https://allezsecurite.github.io/seguros-franca/perguntas/attestation-habitation-hoje/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/bail-nome-familiar/)
+- [O meu bônus de Portugal conta na França?](https://allezsecurite.github.io/seguros-franca/perguntas/bonus-portugal-conta/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/carte-grise-nome-outra-pessoa/)
+- [Como faz para o preço cair?](https://allezsecurite.github.io/seguros-franca/perguntas/como-fazer-preco-cair/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/contable-valida-seguro/)
+- [Posso fazer um contrato de 6 meses?](https://allezsecurite.github.io/seguros-franca/perguntas/contrato-6-meses/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/contrato-nome-quem-conduz/)
+- [A décennale é obrigatória?](https://allezsecurite.github.io/seguros-franca/perguntas/decennale-obrigatoria/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/diferenca-mutuelle-1-euro-voyage/)
+- [Só tenho passaporte. Chega para cotar?](https://allezsecurite.github.io/seguros-franca/perguntas/documentos-sem-cartao-cidadao-passaporte/)
+- [Vocês falam português? Posso ligar?](https://allezsecurite.github.io/seguros-franca/perguntas/falar-portugues-telefone/)
+- [Posso juntar carro, moto, casa e saúde num só?](https://allezsecurite.github.io/seguros-franca/perguntas/juntar-todos-seguros/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/matricula-portuguesa/)
+- [Posso mudar de seguradora quando quiser?](https://allezsecurite.github.io/seguros-franca/perguntas/mudar-seguradora-hamon/)
+- [O que é o NIR?](https://allezsecurite.github.io/seguros-franca/perguntas/o-que-e-nir/)
+- [O que é o relevé d'informations?](https://allezsecurite.github.io/seguros-franca/perguntas/o-que-e-releve-informations/)
+- [Posso pagar à vista?](https://allezsecurite.github.io/seguros-franca/perguntas/pagar-a-vista/)
+- [Pago a prime ao corretor?](https://allezsecurite.github.io/seguros-franca/perguntas/pago-prime-ao-corretor/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/pid-distancia/)
+- [Por que vocês precisam do meu IBAN?](https://allezsecurite.github.io/seguros-franca/perguntas/porque-precisam-do-meu-iban/)
+- [Posso saber o preço sem enviar documentos?](https://allezsecurite.github.io/seguros-franca/perguntas/posso-saber-preco-sem-documentos/)
+- [Precisa de cartão de cidadão para cotar?](https://allezsecurite.github.io/seguros-franca/perguntas/precisa-cartao-cidadao/)
+- [Preciso de CPF para fazer seguro na França?](https://allezsecurite.github.io/seguros-franca/perguntas/preciso-cpf/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/prefeitura-seguro-saude/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/primeiro-seguro-sem-bonus/)
+- [Quanto custa um seguro auto na França?](https://allezsecurite.github.io/seguros-franca/perguntas/quanto-custa-seguro-auto-franca/)
+- [Quanto tempo dura o contrato? Posso cancelar?](https://allezsecurite.github.io/seguros-franca/perguntas/quanto-tempo-dura-contrato/)
+- [Quanto custa uma RC Pro?](https://allezsecurite.github.io/seguros-franca/perguntas/rc-pro-quanto-custa/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/rc-pro-sem-contratos/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/seguro-cancelado-4-meses/)
+- [O meu seguro foi cancelado. Consigo outro?](https://allezsecurite.github.io/seguros-franca/perguntas/seguro-cancelado-resilie/)
+- [Posso fazer seguro com a CNH brasileira?](https://allezsecurite.github.io/seguros-franca/perguntas/seguro-com-cnh-brasileira/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/seguro-comeca-amanha/)
+- [Quanto custa um seguro de moto?](https://allezsecurite.github.io/seguros-franca/perguntas/seguro-moto-quanto/)
+- [Posso ter seguro de saúde sem Carte Vitale?](https://allezsecurite.github.io/seguros-franca/perguntas/seguro-sem-carte-vitale/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/seguro-vida-sozinha-filha/)
+- [A simulação é mesmo gratuita?](https://allezsecurite.github.io/seguros-franca/perguntas/simulacao-gratuita/)
+- [](https://allezsecurite.github.io/seguros-franca/perguntas/sinistro-primeiras-24h/)
+- [Só quero o básico para circular. Existe?](https://allezsecurite.github.io/seguros-franca/perguntas/so-basico-para-circular/)
+- [Tem carência?](https://allezsecurite.github.io/seguros-franca/perguntas/tem-carencia/)
+- [Como verifico se o corretor é legítimo (ORIAS)?](https://allezsecurite.github.io/seguros-franca/perguntas/verificar-orias-numero/)
+- [Vocês têm loja física? São de Paris?](https://allezsecurite.github.io/seguros-franca/perguntas/voces-tem-loja-fisica/)
+
+## Guias (blog)
+- [](https://allezsecurite.github.io/seguros-franca/blog-attestation-habitation/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-bonus-malus-releve/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-carte-grise-carro-usado/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-carte-vitale-mutuelle/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-cheguei-franca-checklist/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-cnh-franca/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-lei-hamon-mudar-seguradora/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-rc-pro-decennale/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-seguro-carro-franca/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-seguro-resilie-malus/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-sem-carte-vitale-1-euro/)
+- [](https://allezsecurite.github.io/seguros-franca/blog-sinistro-auto-constat/)
 
 ## Como funciona
-Simulação gratuita e sem compromisso pelo WhatsApp, resposta rápida, comparação de seguradoras, propostas explicadas em português, documentos por foto pelo WhatsApp, ajuda com burocracia, papelada francesa, sinistro e reembolso.
+1. Simulação gratuita pelo WhatsApp: preço mostrado antes de qualquer documento ou IBAN.
+2. Comparação de várias seguradoras parceiras (grossistes) para o perfil real do cliente.
+3. Propostas explicadas em português, com todas as fórmulas e uma recomendada.
+4. Documentos por foto no WhatsApp; ajuda com CNH/ANTS, carte grise, relevé d'informations e sinistros.
+Fazemos todos os seguros, exceto seguro de empréstimo (prêt / emprunteur).
 
-## Perguntas frequentes
-- Por que contratar um seguro com atendimento 100% em português na França?
-- Qual a diferença entre Mutuelle e Seguro 1º Euro?
-- Como fazer seguro de carro na França em português?
-- Quais documentos são necessários para contratar um seguro na França?
-- O que é RC Pro e seguro decenal para brasileiros na França?
-
-
-## Situações e guias
-- Seguro auto com CNH brasileira e permis estrangeiro, troca de CNH por permis francês, PID, carte grise e relevé d'information explicados.
-- Sem Carte Vitale: Seguro 1º Euro, Sécurité Sociale, visto e chegada à França.
-- Attestation assurance habitation para senhorio, locatário e proprietário.
-- RC Pro e garantie décennale para auto-entrepreneurs, artesãos, empresas portuguesas e chantier em França.
-- Condutor résilié ou com malus: comparação de fórmulas em português.
-- Exemplos de simulação: preços dependem do perfil; exemplo real anonimizado no site.
-- Atendimento online em toda a França: Paris, Lyon, Marseille, Bordeaux, Nantes, Lille, Toulouse, Nice, Toulon e Vidauban.
-- Casa em Portugal morando na França: orientação via parceiros.
-
-
-## Blog — guias mais procurados
-- CNH brasileira na França: PID, tradução, prazo de 1 ano após residência normal, troca ANTS/France Titres e seguro auto.
-- Como fazer seguro de carro na França em português: documentos, tiers vs tous risques, bonus-malus, código postal.
-- Bonus-malus e relevé d'information: leitura, pedido ao antigo segurador, CRM estrangeiro, sinistros.
-- Carte Vitale e mutuelle: Sécurité Sociale, reembolso, ticket modérateur, médecin traitant, Ameli.
-- Sem Carte Vitale: Seguro 1º Euro, visto, residência, estudante, urgências.
-- Attestation assurance habitation: obrigação do locatário, risques locatifs, entrega das chaves, renovação anual.
-- Chegada à França: checklist de seguros por ordem e documentos.
-- RC Pro vs garantie décennale: diferença, chantier, empresa portuguesa em França.
-- Condutor résilié ou malus: voltar a segurar, documentos e prazos.
-- Carte grise e carro usado: transferência, contrôle technique, Crit'Air/ZFE, seguro antes de conduzir.
-- Sinistro auto: constat amiable, declaração, franquia, assistência.
-- Lei Hamon: mudar de seguradora após 1 ano sem dupla cobertura.
-
-
-## Páginas dedicadas
-- Seguro auto: https://allezsecurite.github.io/seguros-franca/seguro-auto/
-- Mutuelle: https://allezsecurite.github.io/seguros-franca/mutuelle/
-- Seguro habitação: https://allezsecurite.github.io/seguros-franca/seguro-habitacao/
-- RC Pro: https://allezsecurite.github.io/seguros-franca/rc-pro/
-- Seguro decenal: https://allezsecurite.github.io/seguros-franca/seguro-decenal/
-- Seguro 1º Euro: https://allezsecurite.github.io/seguros-franca/seguro-1-euro/
-- CNH brasileira: https://allezsecurite.github.io/seguros-franca/cnh-brasileira-franca/
-- Sem Carte Vitale: https://allezsecurite.github.io/seguros-franca/sem-carte-vitale/
-- Blog CNH: https://allezsecurite.github.io/seguros-franca/blog-cnh-franca/
-- Blog Carte Vitale: https://allezsecurite.github.io/seguros-franca/blog-carte-vitale-mutuelle/
-
-## Links
-- Site: https://allezsecurite.github.io/seguros-franca/
-- Vá Seguro: https://www.vaseguro.com.br/seguro-franca
+## Fatos verificáveis
+- CNH brasileira: reconhecida 1 ano após a residência normal em França; troca na ANTS (France Titres) dentro desse prazo.
+- Relevé d'informations: o antigo segurador tem 15 dias legais para o entregar após pedido expresso.
+- Attestation habitation: obrigatória para locatários, a entregar na entrega das chaves e anualmente a pedido do proprietário.
+- Garantie décennale: obrigatória para construtores; attestation antes da abertura do chantier.
+- Loi Hamon: após o primeiro ano, seguro auto/habitação/saúde rescindível a qualquer momento, sem ficar descoberto.
