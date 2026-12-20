@@ -529,6 +529,11 @@ nav[aria-label="breadcrumb"] a{color:var(--trust)}
 .video-slot .vs-title{font-size:1.65rem;font-weight:800;line-height:1.15;letter-spacing:-.02em;margin:0 0 8px;color:#fff}
 .video-slot .vs-sub{color:#dbeafe;margin:0;max-width:22rem}
 .video-slot .vs-line{width:46px;height:4px;border-radius:999px;background:#fff;margin-bottom:18px}
+.video-slot.video-real{padding:0;background:#082f57}
+.video-slot.video-real::before{display:none}
+.video-slot.video-real video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:20px}
+.video-slot .vs-caption{position:absolute;left:0;right:0;bottom:0;padding:14px 18px;font-size:.86rem;color:#fff;background:linear-gradient(transparent,rgba(4,24,46,.82));border-radius:0 0 20px 20px}
+@media (max-width:720px){.video-slot.video-real{aspect-ratio:4/5}}
 .home-sec{padding:28px 0 2px}
 .price-band-home{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .price-band-home .price-card{padding:18px}
