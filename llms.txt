@@ -117,3 +117,6 @@ Fazemos todos os seguros, exceto seguro de empréstimo (prêt / emprunteur).
 - Attestation habitation: obrigatória para locatários, a entregar na entrega das chaves e anualmente a pedido do proprietário.
 - Garantie décennale: obrigatória para construtores; attestation antes da abertura do chantier.
 - Loi Hamon: após o primeiro ano, seguro auto/habitação/saúde rescindível a qualquer momento, sem ficar descoberto.
+
+- Seguro viagem para visto França: https://allezsecurite.github.io/seguros-franca/blog-seguro-viagem-visto/
+- Seguro escolar em França: https://allezsecurite.github.io/seguros-franca/blog-seguro-escolar/
