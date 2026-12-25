@@ -618,3 +618,31 @@ nav[aria-label="breadcrumb"] a{color:var(--trust)}
 .quick2-btn{margin-top:14px;display:inline-block}
 .cta-next{color:var(--muted);font-size:.92rem;margin-top:10px;max-width:34rem}
 @media (max-width:640px){.quick2-grid{grid-template-columns:1fr}.quick2-btn{display:block;text-align:center}}
+
+/* ============================================================
+   Design v4 (2026-12-25) — regra 60-30-10 (vídeo @matteocourquin)
+   60 = fundo branco limpo · 30 = nuances do azul-marinho
+   (texto, cartões, footer, links) · 10 = verde de ação,
+   só nos botões WhatsApp. Sem âmbar: o preço destaca pelo
+   tamanho/peso, não por uma segunda cor de atenção.
+   Teste dos olhos semicerrados: só o verde deve saltar.
+   ============================================================ */
+:root{
+  --price:var(--ink); --price-soft:var(--trust-soft);
+}
+@media (prefers-color-scheme:dark){
+  :root{ --price:var(--ink); --price-soft:var(--trust-soft); }
+}
+.sit-price,.pb b,.price-card .price,.price-value,.dore{color:var(--ink)}
+.price-card.rec{border-color:var(--trust-solid);background:var(--trust-soft)}
+.price-card.rec .eyebrow{color:var(--trust-solid)}
+@media (prefers-color-scheme:dark){.price-card.rec .eyebrow{color:var(--ink)}}
+.alert-soft{background:var(--trust-soft)!important;border-left-color:var(--trust-solid)}
+/* Botão secundário (verificar ORIAS): contorno, nunca cheio,
+   para não competir com o verde de ação */
+.btn-trust{background:transparent;color:var(--trust-solid);border-color:var(--line-2)}
+.btn-trust:hover{background:var(--trust-soft);color:var(--trust-solid)}
+@media (prefers-color-scheme:dark){
+  .btn-trust{color:var(--ink)}
+  .btn-trust:hover{background:var(--trust-soft);color:var(--ink)}
+}
