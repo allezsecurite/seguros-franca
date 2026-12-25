@@ -608,3 +608,13 @@ nav[aria-label="breadcrumb"] a{color:var(--trust)}
 .blog-card>h1{font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:800;line-height:1.2}
 .fonte-oficial{font-size:.92rem;color:var(--muted);margin:18px 0 4px}
 .fonte-oficial a{color:var(--trust,#0b4f8a);text-decoration:underline;text-underline-offset:2px}
+
+/* Landing conversion (2026-12-25): 2 perguntas, uma ação */
+.quick2{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);max-width:34rem}
+.quick2-title{font-weight:800;margin:0 0 12px}
+.quick2-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quick2 label{font-weight:700;font-size:.92rem;display:block}
+.quick2 select{width:100%;margin-top:5px;padding:11px 12px;border:1px solid var(--line-2);border-radius:var(--radius-s);background:var(--surface);color:var(--ink);font-size:1rem}
+.quick2-btn{margin-top:14px;display:inline-block}
+.cta-next{color:var(--muted);font-size:.92rem;margin-top:10px;max-width:34rem}
+@media (max-width:640px){.quick2-grid{grid-template-columns:1fr}.quick2-btn{display:block;text-align:center}}
