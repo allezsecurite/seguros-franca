@@ -646,3 +646,22 @@ nav[aria-label="breadcrumb"] a{color:var(--trust)}
   .btn-trust{color:var(--ink)}
   .btn-trust:hover{background:var(--trust-soft);color:var(--ink)}
 }
+
+/* UX laws 25/12: Hick, Miller, Fitts, Doherty, Von Restorff, gradient, pic-fin */
+.q-count{float:right;font-size:.82rem;font-weight:700;color:var(--muted,#52657a)}
+.q-progress{height:8px;border-radius:99px;background:#eaf1f8;overflow:hidden;margin:0 0 6px}
+.q-progress span{display:block;height:100%;width:25%;border-radius:99px;background:var(--go,#0f7a3d);transition:width .35s ease}
+.q-sub{margin:0 0 12px;font-size:.9rem;color:var(--muted,#52657a)}
+.q-step{margin-top:14px}
+.q-step>span{font-weight:700;display:block;margin-bottom:6px}
+.quick2 select,.quick2 input{width:100%;min-height:52px;padding:12px 14px;border:1.5px solid var(--line-2,#c9d6e4);border-radius:12px;background:var(--surface,#fff);color:var(--ink,#10233c);font-size:1.05rem;transition:border-color .2s ease,box-shadow .2s ease}
+.quick2 select:focus,.quick2 input:focus{outline:none;border-color:var(--go,#0f7a3d);box-shadow:0 0 0 3px rgba(15,122,61,.18)}
+.q-recap{margin:16px 0 0;padding:12px 14px;border-radius:12px;background:#eaf1f8;font-weight:700;color:#082f57;transition:background .3s ease}
+.quick2-btn{display:block;text-align:center;min-height:58px;padding:16px 20px;font-size:1.12rem;font-weight:800;border-radius:14px;transition:transform .15s ease,background .2s ease}
+.quick2-btn:active{transform:scale(.98)}
+.main-nav a{min-height:48px;display:inline-flex;align-items:center}
+@media (max-width:640px){
+  .hero{padding-top:18px}
+  .quick2{padding:16px}
+  .float-wa{width:60px;height:60px}
+}
